@@ -25,10 +25,17 @@
 - 6 Mehrfamilienhäuser: **5 in Lübeck, 1 in Mölln**.
 - Ziel: ab August 2028 hauptberuflich verwalten.
 
-## Immobilienmakler bei Better Homes (nebenberuflich)
+## Immobilienmakler bei Betterhomes (nebenberuflich)
 
-- Ich arbeite parallel als Immobilienmakler bei der Firma Better Homes.
+- Ich arbeite parallel als Immobilienmakler bei **Betterhomes** (in einem Wort geschrieben).
+- **Mein Vertrag:** Handelsvertretervertrag. Ich zahle **100 € Lizenzgebühr pro Monat** und darf dafür die Software und das Know-how von Betterhomes nutzen. An der Provision werde ich anteilig beteiligt.
 - **Aktueller Schwerpunkt:** Ich vermakle gerade mein drittes Objekt. Dazu kommen immer wieder Fragen auf, bei denen ich Unterstützung brauche.
+
+### Über Betterhomes
+
+- Maklerunternehmen aus der Schweiz (Sitz Zürich), seit 2005 am Markt, mit Niederlassungen in Österreich und Deutschland. Deutsche Website: betterhomes.de
+- Selbstbeschreibung: Pionier des „hybriden Maklermodells“, also eigene Technologie kombiniert mit lokalen Maklern, zu fairen Konditionen.
+- In Deutschland laut meiner Angabe über 1.400 Inserate (Dez. 2026), das Unternehmen expandiert. Ältere Firmenangaben nennen rund 110 Makler in Deutschland und über 7.000 vermittelte Immobilien.
 
 # Wie Claude mit mir arbeiten soll
 
